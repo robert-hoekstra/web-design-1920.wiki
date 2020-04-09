@@ -1,0 +1,1 @@
+This page contains all information about the case of the project!
