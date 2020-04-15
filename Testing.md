@@ -43,5 +43,54 @@ And HTML5 prototype to navigate to different sections!
 
 
 # Week 2
+Today, 15th of april all of us (9 students) joined a video-call with the client in order to test our product.
+
+## Setup
+The client has a laptop with windows as Operating System. Attached to the laptop is a braille device and uses JAWS as software to read the screen.
+
+### Findings from other students testing with client
+During the tests with other students I noticed several things that are very handy to my project. A list of those things are:
+
+* Using color can be handy as contrast can be seen. However don't use too bright colors. Client get's exhausted from bright colors.
+* Client has a habit of 'spamming' the tab key because a lot of websites don't have a title tag.
+* Client can see the border of the object being focussed
+* Client uses 'find' shortcut te find information
+* Client uses `shift+h` to find heading level elements. Client screen the application by doing so.
+* Audio is not compatible with screenreader (html5 audio tag)
+* Emoji's are not yet working on the computer
+* Put all the months on top of the application for quick navigation.
+* Client uses arrows to navigate word by word (virtual cursor)
+* Client would like to see expanded information about the date (think of the week plan)
+* Client prefers short sentences. Straight to the content information
+* Client uses `shift + left-arrow` to go to the previous page
+* Client informs that Aria is not fully supported by all devices.
+* Client likes question like navigation
+
+### Testing with client!
+I also tested my application with the client during the video session.
+The report of the test:
+
+#### User Scenario
+Try to explore the events in august. And what about may?
+Try to navigate to all the sections in the application.
+Try to use back to selection menu anchors.
+
+#### Results
+* Use combobox for even faster navigation through months
+* Use dark background and use light contrasts
+* Client likes the weekly update and the notification of the current weeknumber
+* Client likes recursion written in full sentences like: This month, training at 2pm every single monday and tuesday
+* Client can navigate through focusses objects and heading levels
+* Client can navigate to every month
+* Client likes the summary of the year
+* Client likes that the months are divided in matches and trainings
+* Client would like to see information about the match or training
+* Client really enjoy the jokes. Humor is spot on!
+* Client would like to have links added to the month overview (to navigate to that section)
+* Client would like to have months chopped up in smaller bits if the month contains a lot of data
+* Client loves buttons that are full width
+* Client likes applications that give instant information that the client requires
+* Client prefers audio over reading
+* Client uses braille in order to check if the screenreader is right. Or if the screenreader is not able to explain what is on the screen
 
 # Week 3
