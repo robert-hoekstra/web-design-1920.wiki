@@ -94,3 +94,29 @@ Try to use back to selection menu anchors.
 * Client uses braille in order to check if the screenreader is right. Or if the screenreader is not able to explain what is on the screen
 
 # Week 3
+Today, 22th of april all of us (9 students) joined a video-call with the client in order to test our product.
+
+## Setup
+The client has a laptop with windows as Operating System. Attached to the laptop is a braille device and uses JAWS as software to read the screen.
+
+### Scenarios
+In order to test again with the client I set-up some scenarios that help me discover what works and what doesn't
+
+* Navigate to August
+* Check what's the first thing on the schedule
+* Go to your first match
+* Go back to selection menu anytime when you are done with what you looked up
+* Try to read the text
+* Try to describe what you see when you hit the selection menu
+* Can you read what's on the elements?
+
+### Findings
+Overal the test went great. My client finished all the scenario's just like I would the client to act. However there was one problem that I can't seem to reproduce:
+
+The client uses JAWS and for some reason the focus and viewport of the browser get's all mingled up when the client interacts with an anchor tag that should navigate to content on the same page.
+
+I tried to reproduce this with Voice-Over, and with special thanks to Tomas with JAWS. However both of us could not reproduce the problem. Tomas even got inconsistency with errors. When you navigate to `url.com#link` the browser sometimes jumps to the item or does totally nothing.
+
+My client was really happy with the fact that when the clients screenreader failed (it crashed) the client was still able to navigate and use core html5 functions that are improved for accessibility, great succes!
+
+I am going to check for some nifty javascript functions but first I will deepdive in the screenreader behavior on my product. 
