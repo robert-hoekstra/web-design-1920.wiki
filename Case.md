@@ -1,1 +1,3 @@
-This page contains all information about the case of the project!
+My client has a big problem. The client competes in a lanecycling division of the highest order. The client gets a full schedule each year made in Microsoft Office Excel! The schedule works by color notations and ofcourse cells filled in with strings. Problem? My client lost sight several years ago. So my client uses a Braille keyboard tool attached to here Macintosh or iPad. The client uses JAWS on the laptop for screenreading. And Voice Over by Apple on the Apple iPhone.
+
+I am going to create a tool where my client can navigate and find stuff in the spreadsheet without too much effort. By designing a tool that follows the W3C standards, being semantically correct and scoring high on A11Y. The tool will be designed to be used with an screenreader and user input. My client told me that the client prefers text as an input as talking to a device is something to be considered awkward in the Netherlands.
