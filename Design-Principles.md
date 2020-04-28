@@ -84,13 +84,23 @@ I designed a product that fits the needs of my client by presenting a overview w
 * What weeknumber it is
 
 Also the product has a very basic navigation that is tweaked to the needs of the client.
-Therefore the client does not need to skip bloated navigation. The client can navigate through the entire schedule by using the HTML5
-
-
+Therefore the client does not need to skip bloated navigation. The client can navigate through the entire schedule by using the HTML5 native functionality. However using the application with own preferred devices is also completely possible. I aimed to design a product that fits the behavior of my client's devices.
 
 ## Prioritize Identity
+The complete website can be visited my anyone. However the website is 100% tailored to the needs of my client. My client needs to have the best user experience the client can have when visiting the product.
+
+I aim to design products that are a11y for everybody. Rather than seeing people with a 'handicap' as a small irrelevant portion. I believe by designing a product that is a11y from the ground up, saves you time and frustration in the long run. And eventually, will save you more money!
+
+By designing this product for my client I discovered that creating a product with these principles in mind. You can actually create a lot more interesting and funny products!
 
 ## Add nonsense
+The fun part of the exclusive principles.
+Add nonsense is where it's all about the creative mind. Add stuff to the product that might be unusual or even not needed. However by adding nonsense, we as designers can create stuff that might be pretty funny, or even add an extra level of user-experience.
+
+I choose to make the complete product personalized for my client. And adding some jokes now and then to change to repeating patterns my client comes across all day long.
+
+I am going to add more stuff. Keep following this wiki!
+
 
 
 
