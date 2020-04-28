@@ -74,6 +74,18 @@ the client wants:
 ## Ignore Conventions
 A lot of websites are designed by some conventions that seem to be de standard. While the standards work for many people. They suck for screenreaders and people that are not capable of seeing the content themselves.
 
+My client is 'allergic' to clouded websites. Thus the effect of following conventions lead to my client uses shortcuts to skip most of the content. Because most of the time the first blocks of content are irrelevant to my client.
+
+I aimed to design a product that does not follow these conventions. My application is built to be used with the default screenreader available on a device. Or an installed reader just like JAWS.
+
+I designed a product that fits the needs of my client by presenting a overview with default information like:
+* What day it is
+* If there is anything left for the week to do
+* What weeknumber it is
+
+Also the product has a very basic navigation that is tweaked to the needs of the client.
+Therefore the client does not need to skip bloated navigation. The client can navigate through the entire schedule by using the HTML5
+
 
 
 ## Prioritize Identity
