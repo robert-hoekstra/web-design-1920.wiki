@@ -93,6 +93,12 @@ I aim to design products that are a11y for everybody. Rather than seeing people 
 
 By designing this product for my client I discovered that creating a product with these principles in mind. You can actually create a lot more interesting and funny products!
 
+For this product the design is made based on the preferred actions and informations of the client. For instance the information can be found through different/multiple ways depending on what the client wants to find first.
+
+However next to that, the structure of the product never changes because the client does not like it when the structure of a product changes for no reason at all.
+
+The client can be lead through the product step by step. As all HTML is written as spoken text to the client. But the client can also use shortcuts or whatever ways of navigating suits the clients' needs.
+
 ## Add nonsense
 The fun part of the exclusive principles.
 Add nonsense is where it's all about the creative mind. Add stuff to the product that might be unusual or even not needed. However by adding nonsense, we as designers can create stuff that might be pretty funny, or even add an extra level of user-experience.
