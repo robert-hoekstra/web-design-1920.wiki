@@ -71,9 +71,9 @@ I also tested my application with the client during the video session.
 The report of the test:
 
 #### User Scenario
-Try to explore the events in august. And what about may?
-Try to navigate to all the sections in the application.
-Try to use back to selection menu anchors.
+* Try to explore the events in august. And what about may?
+* Try to navigate to all the sections in the application.
+* Try to use back to selection menu anchors.
 
 #### Results
 * Use combobox for even faster navigation through months
