@@ -105,6 +105,8 @@ Add nonsense is where it's all about the creative mind. Add stuff to the product
 
 I choose to make the complete product personalized for my client. And adding some jokes now and then to change to repeating patterns my client comes across all day long.
 
+The website will sometime pronounce words or sentences in the voice of an other language. And while my client is at it. She will be be guided by her favorite tools and her guiding-dog!
+
 I am going to add more stuff. Keep following this wiki!
 
 
