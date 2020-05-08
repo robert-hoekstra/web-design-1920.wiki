@@ -16,3 +16,6 @@ This page will contain all iterations made on this project.
 * Added title
 * Added focus to elements
 * Added styling to focus elements
+* Add h5 elements to month headers.
+* Added lang attributes to foreign names
+* Added custom cursor, client's friend will guide the client even on the web!
