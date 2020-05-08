@@ -19,3 +19,5 @@ This page will contain all iterations made on this project.
 * Add h5 elements to month headers.
 * Added lang attributes to foreign names
 * Added custom cursor, client's friend will guide the client even on the web!
+* Changed colors for better contrast
+* Changed focus effect for better feel of control
